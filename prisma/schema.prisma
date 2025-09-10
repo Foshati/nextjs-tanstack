@@ -17,7 +17,7 @@ model User {
   id      String    @id @default(uuid())
   name    String
   notes   Note[]
-  Comment Comment[]
+  comments Comment[]
 }
 
 model Note {
